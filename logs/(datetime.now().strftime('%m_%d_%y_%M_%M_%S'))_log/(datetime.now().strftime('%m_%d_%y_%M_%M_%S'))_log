@@ -1,1 +1,306 @@
 [2026-01-12 11:11:31,859] 19 root INFO - Logging has started
+[2026-01-26 19:02:39,888] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:02:39,895] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:02:39,906] 35 root INFO - Raw data is saved
+[2026-01-26 19:02:39,918] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:02:39,925] 75 root INFO - Read train and test data completed
+[2026-01-26 19:02:39,925] 77 root INFO - Obtaining preprocessor object
+[2026-01-26 19:02:39,925] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:02:39,925] 55 root INFO - Categorical columns: {'gender', 'race_ethnicity', 'parental_level_of_education', 'test_preparation_course', 'lunch'}
+[2026-01-26 19:02:39,925] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:02:39,926] 112 root INFO - Error in Data Transformation
+[2026-01-26 19:04:17,816] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:04:17,821] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:04:17,826] 35 root INFO - Raw data is saved
+[2026-01-26 19:04:17,847] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:04:17,852] 75 root INFO - Read train and test data completed
+[2026-01-26 19:04:17,852] 77 root INFO - Obtaining preprocessor object
+[2026-01-26 19:04:17,853] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:04:17,853] 55 root INFO - Categorical columns: {'race_ethnicity', 'parental_level_of_education', 'test_preparation_course', 'lunch', 'gender'}
+[2026-01-26 19:04:17,853] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:04:17,853] 112 root INFO - Error in Data Transformation
+[2026-01-26 19:07:51,831] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:07:51,836] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:07:51,840] 35 root INFO - Raw data is saved
+[2026-01-26 19:07:51,847] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:07:51,851] 75 root INFO - Read train and test data completed
+[2026-01-26 19:07:51,852] 77 root INFO - Obtaining preprocessor object
+[2026-01-26 19:07:51,852] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:07:51,852] 55 root INFO - Categorical columns: {'test_preparation_course', 'race_ethnicity', 'gender', 'lunch', 'parental_level_of_education'}
+[2026-01-26 19:07:51,852] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:07:51,852] 112 root INFO - Error in Data Transformation
+[2026-01-26 19:08:22,612] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:08:22,619] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:08:22,625] 35 root INFO - Raw data is saved
+[2026-01-26 19:08:22,635] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:08:22,642] 75 root INFO - Read train and test data completed
+[2026-01-26 19:08:22,643] 77 root INFO - Obtaining preprocessor object
+[2026-01-26 19:08:22,643] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:08:22,643] 55 root INFO - Categorical columns: {'gender', 'test_preparation_course', 'parental_level_of_education', 'race_ethnicity', 'lunch'}
+[2026-01-26 19:08:22,643] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:08:22,646] 114 root INFO - Error in Data Transformation
+[2026-01-26 19:09:33,420] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:09:33,425] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:09:33,431] 35 root INFO - Raw data is saved
+[2026-01-26 19:09:33,438] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:09:33,442] 75 root INFO - Read train and test data completed
+[2026-01-26 19:09:33,442] 77 root INFO - Obtaining preprocessor object
+[2026-01-26 19:09:33,443] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:09:33,443] 55 root INFO - Categorical columns: {'gender', 'lunch', 'race_ethnicity', 'parental_level_of_education', 'test_preparation_course'}
+[2026-01-26 19:09:33,443] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:09:33,445] 92 root INFO - Applying preprocessing object on training and testing datasets
+[2026-01-26 19:09:33,445] 114 root INFO - Error in Data Transformation
+[2026-01-26 19:10:37,133] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:10:37,139] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:10:37,147] 35 root INFO - Raw data is saved
+[2026-01-26 19:10:37,155] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:10:37,160] 75 root INFO - Read train and test data completed
+[2026-01-26 19:10:37,160] 77 root INFO - Obtaining preprocessor object
+[2026-01-26 19:10:37,160] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:10:37,160] 55 root INFO - Categorical columns: {'lunch', 'race_ethnicity', 'test_preparation_course', 'gender', 'parental_level_of_education'}
+[2026-01-26 19:10:37,160] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:10:37,162] 92 root INFO - Applying preprocessing object on training and testing datasets
+[2026-01-26 19:10:37,163] 114 root INFO - Error in Data Transformation
+[2026-01-26 19:14:30,005] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:14:30,010] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:14:30,015] 35 root INFO - Raw data is saved
+[2026-01-26 19:14:30,022] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:14:30,027] 89 root INFO - Read train and test data completed
+[2026-01-26 19:14:30,027] 91 root INFO - Obtaining preprocessor object
+[2026-01-26 19:14:30,027] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:14:30,027] 55 root INFO - Categorical columns: {'parental_level_of_education', 'test_preparation_course', 'lunch', 'race_ethnicity', 'gender'}
+[2026-01-26 19:14:30,027] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:14:30,028] 128 root INFO - Error in Data Transformation
+[2026-01-26 19:16:51,424] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:16:51,428] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:16:51,432] 35 root INFO - Raw data is saved
+[2026-01-26 19:16:51,439] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:16:51,445] 89 root INFO - Read train and test data completed
+[2026-01-26 19:16:51,445] 91 root INFO - Obtaining preprocessor object
+[2026-01-26 19:16:51,445] 30 root INFO - Data Transformation initiated
+[2026-01-26 19:16:51,445] 55 root INFO - Categorical columns: {'gender', 'race_ethnicity', 'test_preparation_course', 'parental_level_of_education', 'lunch'}
+[2026-01-26 19:16:51,445] 56 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:16:51,447] 106 root INFO - Applying preprocessing object on training and testing datasets
+[2026-01-26 19:16:51,447] 128 root INFO - Error in Data Transformation
+[2026-01-26 19:19:44,684] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:19:44,690] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:19:44,699] 35 root INFO - Raw data is saved
+[2026-01-26 19:19:44,711] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:19:44,711] 83 root INFO - Starting data transformation
+[2026-01-26 19:19:44,718] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:19:44,719] 34 root INFO - Creating data transformer object
+[2026-01-26 19:19:44,719] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:19:44,719] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:19:44,719] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:19:44,748] 152 root ERROR - Error in initiate_data_transformation
+[2026-01-26 19:21:57,599] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:21:57,603] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:21:57,608] 35 root INFO - Raw data is saved
+[2026-01-26 19:21:57,615] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:21:57,616] 83 root INFO - Starting data transformation
+[2026-01-26 19:21:57,621] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:21:57,623] 34 root INFO - Creating data transformer object
+[2026-01-26 19:21:57,623] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:21:57,623] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:21:57,623] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:21:57,645] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:21:57,647] 30 root INFO - Split training and test input data
+[2026-01-26 19:24:45,818] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:24:45,830] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:24:45,835] 35 root INFO - Raw data is saved
+[2026-01-26 19:24:45,841] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:24:45,842] 83 root INFO - Starting data transformation
+[2026-01-26 19:24:45,847] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:24:45,848] 34 root INFO - Creating data transformer object
+[2026-01-26 19:24:45,849] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:24:45,849] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:24:45,849] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:24:45,866] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:24:45,867] 30 root INFO - Split training and test input data
+[2026-01-26 19:26:59,433] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:26:59,440] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:26:59,448] 35 root INFO - Raw data is saved
+[2026-01-26 19:26:59,459] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:26:59,459] 83 root INFO - Starting data transformation
+[2026-01-26 19:26:59,466] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:26:59,468] 34 root INFO - Creating data transformer object
+[2026-01-26 19:26:59,468] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:26:59,468] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:26:59,468] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:26:59,497] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:26:59,497] 30 root INFO - Split training and test input data
+[2026-01-26 19:27:32,078] 27 root INFO - Data Ingestion method starts
+[2026-01-26 19:27:32,083] 30 root INFO - Dataset read as pandas dataframe
+[2026-01-26 19:27:32,088] 35 root INFO - Raw data is saved
+[2026-01-26 19:27:32,096] 42 root INFO - Ingestion of data is completed
+[2026-01-26 19:27:32,096] 83 root INFO - Starting data transformation
+[2026-01-26 19:27:32,102] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:27:32,104] 34 root INFO - Creating data transformer object
+[2026-01-26 19:27:32,104] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:27:32,104] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:27:32,104] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:27:32,122] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:27:32,122] 33 root INFO - Split training and test input data
+[2026-01-26 19:31:29,919] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:31:29,923] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:31:29,929] 35 root INFO - Train test split initiated
+[2026-01-26 19:31:29,936] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:31:29,942] 82 root INFO - Read train and test data completed
+[2026-01-26 19:31:29,942] 84 root INFO - Obtaining preprocessing object
+[2026-01-26 19:31:29,942] 58 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:31:29,942] 59 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:32:36,030] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:32:36,036] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:32:36,045] 35 root INFO - Train test split initiated
+[2026-01-26 19:32:36,056] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:32:36,063] 82 root INFO - Read train and test data completed
+[2026-01-26 19:32:36,063] 84 root INFO - Obtaining preprocessing object
+[2026-01-26 19:32:36,063] 58 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:32:36,063] 59 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:32:36,066] 97 root INFO - Applying preprocessing object on training dataframe and testing dataframe.
+[2026-01-26 19:33:14,548] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:33:14,554] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:33:14,561] 35 root INFO - Train test split initiated
+[2026-01-26 19:33:14,571] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:33:14,571] 83 root INFO - Starting data transformation
+[2026-01-26 19:33:14,579] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:33:14,580] 34 root INFO - Creating data transformer object
+[2026-01-26 19:33:14,581] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:33:14,581] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:33:14,581] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:33:14,602] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:33:14,602] 33 root INFO - Split training and test input data
+[2026-01-26 19:34:48,651] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:34:48,655] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:34:48,660] 35 root INFO - Train test split initiated
+[2026-01-26 19:34:48,667] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:34:48,667] 83 root INFO - Starting data transformation
+[2026-01-26 19:34:48,672] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:34:48,674] 34 root INFO - Creating data transformer object
+[2026-01-26 19:34:48,674] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:34:48,674] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:34:48,674] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:34:48,699] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:34:48,699] 33 root INFO - Split training and test input data
+[2026-01-26 19:39:49,998] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:39:50,003] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:39:50,008] 35 root INFO - Train test split initiated
+[2026-01-26 19:39:50,015] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:39:50,015] 83 root INFO - Starting data transformation
+[2026-01-26 19:39:50,020] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:39:50,022] 34 root INFO - Creating data transformer object
+[2026-01-26 19:39:50,022] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:39:50,022] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:39:50,022] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:39:50,044] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:39:50,044] 33 root INFO - Split training and test input data
+[2026-01-26 19:41:10,075] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:41:10,080] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:41:10,085] 35 root INFO - Train test split initiated
+[2026-01-26 19:41:10,091] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:41:10,091] 83 root INFO - Starting data transformation
+[2026-01-26 19:41:10,096] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:41:10,098] 34 root INFO - Creating data transformer object
+[2026-01-26 19:41:10,098] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:41:10,098] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:41:10,098] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:41:10,122] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:41:10,122] 33 root INFO - Split training and test input data
+[2026-01-26 19:44:56,962] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:44:56,968] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:44:56,976] 35 root INFO - Train test split initiated
+[2026-01-26 19:44:56,986] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:44:56,987] 83 root INFO - Starting data transformation
+[2026-01-26 19:44:56,993] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:44:56,995] 34 root INFO - Creating data transformer object
+[2026-01-26 19:44:56,995] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:44:56,995] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:44:56,995] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:44:57,021] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:44:57,021] 33 root INFO - Split training and test input data
+[2026-01-26 19:49:53,158] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 19:49:53,165] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 19:49:53,175] 35 root INFO - Train test split initiated
+[2026-01-26 19:49:53,186] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 19:49:53,186] 83 root INFO - Starting data transformation
+[2026-01-26 19:49:53,195] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 19:49:53,197] 34 root INFO - Creating data transformer object
+[2026-01-26 19:49:53,198] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 19:49:53,198] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 19:49:53,198] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 19:49:53,225] 143 root INFO - Data transformation completed successfully
+[2026-01-26 19:49:53,226] 33 root INFO - Split training and test input data
+[2026-01-26 21:33:02,437] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 21:33:02,447] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 21:33:02,453] 35 root INFO - Train test split initiated
+[2026-01-26 21:33:02,465] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 21:33:02,465] 83 root INFO - Starting data transformation
+[2026-01-26 21:33:02,470] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 21:33:02,473] 34 root INFO - Creating data transformer object
+[2026-01-26 21:33:02,473] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 21:33:02,473] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 21:33:02,473] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 21:33:02,495] 143 root INFO - Data transformation completed successfully
+[2026-01-26 21:33:02,496] 33 root INFO - Split training and test input data
+[2026-01-26 21:34:07,822] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 21:34:07,824] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 21:34:07,827] 35 root INFO - Train test split initiated
+[2026-01-26 21:34:07,832] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 21:34:07,832] 83 root INFO - Starting data transformation
+[2026-01-26 21:34:07,835] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 21:34:07,836] 34 root INFO - Creating data transformer object
+[2026-01-26 21:34:07,836] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 21:34:07,836] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 21:34:07,836] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 21:34:07,847] 143 root INFO - Data transformation completed successfully
+[2026-01-26 21:34:07,847] 33 root INFO - Split training and test input data
+[2026-01-26 21:42:03,562] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 21:42:03,565] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 21:42:03,568] 35 root INFO - Train test split initiated
+[2026-01-26 21:42:03,572] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 21:42:03,572] 83 root INFO - Starting data transformation
+[2026-01-26 21:42:03,575] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 21:42:03,577] 34 root INFO - Creating data transformer object
+[2026-01-26 21:42:03,577] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 21:42:03,577] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 21:42:03,577] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 21:42:03,589] 143 root INFO - Data transformation completed successfully
+[2026-01-26 21:42:03,589] 33 root INFO - Split training and test input data
+[2026-01-26 21:44:28,833] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 21:44:28,836] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 21:44:28,839] 35 root INFO - Train test split initiated
+[2026-01-26 21:44:28,844] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 21:44:28,844] 83 root INFO - Starting data transformation
+[2026-01-26 21:44:28,847] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 21:44:28,848] 34 root INFO - Creating data transformer object
+[2026-01-26 21:44:28,849] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 21:44:28,849] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 21:44:28,849] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 21:44:28,862] 143 root INFO - Data transformation completed successfully
+[2026-01-26 21:44:28,862] 33 root INFO - Split training and test input data
+[2026-01-26 21:46:19,366] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 21:46:19,369] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 21:46:19,372] 35 root INFO - Train test split initiated
+[2026-01-26 21:46:19,377] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 21:46:19,377] 83 root INFO - Starting data transformation
+[2026-01-26 21:46:19,380] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 21:46:19,381] 34 root INFO - Creating data transformer object
+[2026-01-26 21:46:19,381] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 21:46:19,382] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 21:46:19,382] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 21:46:19,393] 143 root INFO - Data transformation completed successfully
+[2026-01-26 21:46:19,394] 33 root INFO - Split training and test input data
+[2026-01-26 21:46:22,478] 107 root INFO - Best found model on both training and testing dataset
+[2026-01-26 21:46:41,644] 26 root INFO - Entered the data ingestion method or component
+[2026-01-26 21:46:41,647] 29 root INFO - Read the dataset as dataframe
+[2026-01-26 21:46:41,650] 35 root INFO - Train test split initiated
+[2026-01-26 21:46:41,654] 42 root INFO - Inmgestion of the data iss completed
+[2026-01-26 21:46:41,654] 83 root INFO - Starting data transformation
+[2026-01-26 21:46:41,657] 101 root INFO - Train and test data loaded and normalized
+[2026-01-26 21:46:41,658] 34 root INFO - Creating data transformer object
+[2026-01-26 21:46:41,658] 65 root INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-01-26 21:46:41,658] 66 root INFO - Categorical columns: ['gender', 'race_ethnicity', 'parental_level_of_education', 'lunch', 'test_preparation_course']
+[2026-01-26 21:46:41,658] 120 root INFO - Applying preprocessing on training and testing data
+[2026-01-26 21:46:41,669] 143 root INFO - Data transformation completed successfully
+[2026-01-26 21:46:41,669] 33 root INFO - Split training and test input data
+[2026-01-26 21:46:44,408] 107 root INFO - Best found model on both training and testing dataset
