@@ -1,147 +1,291 @@
-title: "Student Performance Prediction – End-to-End Machine Learning Pipeline"
+# 📘 Project Overview  
+## Student Performance Prediction – End-to-End Machine Learning Pipeline
 
-overview: >
-  This project implements a complete end-to-end machine learning pipeline
-  to predict a student’s math score using demographic and educational features.
-  The system follows real-world ML engineering practices, covering everything
-  from data ingestion to deployment using a Flask web application.
+---
 
-problem_statement: >
-  The objective of this project is to predict a student’s math score based on
-  factors such as gender, parental education level, lunch type, and test
-  preparation course. The focus is not only on model accuracy, but also on
-  building a scalable, reproducible, and production-ready ML pipeline.
+## 📌 Problem Statement
 
-solution_overview:
-  - Raw data ingestion
-  - Data preprocessing and feature engineering
-  - Model training with selective hyperparameter tuning
-  - Model evaluation and comparison
-  - Saving trained artifacts (.pkl files)
-  - Web-based inference using Flask
+The objective of this project is to build an **end-to-end machine learning pipeline**
+that predicts a student’s **math score** based on demographic, educational, and
+test-related factors such as:
 
-architecture: |
-  CSV Dataset
-     ↓
-  Data Ingestion
-     ↓
-  Train / Test Split
-     ↓
-  Data Transformation (Preprocessing)
-     ↓
-  Model Training + Hyperparameter Tuning
-     ↓
-  Model Evaluation
-     ↓
-  Saved Artifacts (.pkl)
-     ↓
-  Flask App → Prediction
+- Gender  
+- Parental level of education  
+- Lunch type  
+- Test preparation course  
 
-technology_stack:
-  programming_language: "Python 3.x"
-  data_processing: ["pandas", "numpy"]
-  machine_learning: ["scikit-learn", "CatBoost"]
-  model_serialization: ["pickle", "joblib"]
-  web_framework: "Flask"
-  version_control: "Git"
+The project demonstrates **real-world ML engineering practices**, covering the
+complete lifecycle from **data ingestion to model deployment using Flask**.
 
-project_structure: |
-  ML_project/
-  ├── app.py                      # Flask application
-  ├── artifacts/                  # Saved models & preprocessors
-  ├── src/
-  │   ├── components/
-  │   │   ├── data_ingestion.py
-  │   │   ├── data_transformation.py
-  │   │   └── model_trainer.py
-  │   ├── utils.py
-  │   ├── exception.py
-  │   └── logger.py
-  ├── docs/
-  │   ├── PROJECT_OVERVIEW.md
-  │   ├── architecture.md
-  │   ├── data_ingestion.md
-  │   ├── data_transformation.md
-  │   ├── model_trainer.md
-  │   ├── utils.md
-  │   └── glossary.md
-  ├── requirements.txt
-  └── README.md
+---
 
-key_components:
-  data_ingestion: >
-    Handles reading raw data, validating input files, performing train-test
-    splits, and storing processed datasets. This component ensures that raw
-    data is handled separately from modeling logic and allows reproducibility.
+## 🧠 Solution Overview
 
-  data_transformation: >
-    Converts raw tabular data into a machine-learning-ready format by handling
-    missing values, encoding categorical features, scaling numerical features,
-    and saving preprocessing logic for reuse during inference.
+The project follows a **modular, scalable, and production-aligned architecture**
+focused on maintainability, reproducibility, and extensibility.
 
-  model_trainer: >
-    Trains multiple regression models, applies selective hyperparameter tuning,
-    evaluates performance using R² score, and compares models to identify the
-    best-performing approach.
+### Core Pipeline Stages
 
-  utilities: >
-    Provides reusable helper functions such as saving/loading objects and
-    evaluating models. This prevents code duplication and keeps the pipeline
-    clean and maintainable.
+- Raw data ingestion  
+- Data preprocessing and feature engineering  
+- Model training with **selective hyperparameter tuning**  
+- Model evaluation and comparison  
+- Artifact persistence using `.pkl` files  
+- Web-based inference using Flask  
 
-  exception_handling: >
-    Implements standardized exception handling that reports clear error
-    messages along with file names and line numbers to simplify debugging.
+---
 
-  logging: >
-    Centralizes logging to track pipeline execution, debug issues, and support
-    future monitoring or production use.
+## 🏗️ High-Level Architecture
 
-  flask_application: >
-    Acts as the deployment layer that loads trained models and preprocessors,
-    accepts user input through a web interface, performs predictions, and
-    displays results to the user.
+CSV Dataset
+↓
+Data Ingestion
+↓
+Train / Test Split
+↓
+Data Transformation (Preprocessing)
+↓
+Model Training + Hyperparameter Tuning
+↓
+Model Evaluation
+↓
+Saved Artifacts (.pkl)
+↓
+Flask Application → Prediction
 
-final_pipeline_flow: |
-  Raw Data
-     ↓
-  Data Ingestion
-     ↓
-  Data Transformation (preprocessor.pkl)
-     ↓
-  Model Training
-     ↓
-  Model Evaluation
-     ↓
-  Saved Artifacts
-     ↓
-  Flask Application
-     ↓
-  User Prediction
 
-design_principles:
-  - Modular code structure
-  - Separation of concerns
-  - Reproducibility
-  - Scalability
-  - Production readiness
+---
 
-learning_outcomes:
-  - Building real-world ML pipelines
-  - Debugging production-level ML issues
-  - Writing clean and maintainable code
-  - Applying hyperparameter tuning correctly
-  - Deploying ML models using Flask
+## 🛠️ Technology Stack
 
-future_enhancements:
-  - Model versioning
-  - REST API using FastAPI
-  - Dockerization
-  - CI/CD integration
-  - Model monitoring and logging
+### Programming Language
+- Python 3.x
 
-conclusion: >
-  This project demonstrates a complete machine learning workflow that combines
-  data science, software engineering, and deployment practices. It is suitable
-  for portfolio presentation, technical interviews, and future production
-  enhancements.
+### Libraries & Frameworks
+
+| Category | Tools |
+|--------|------|
+| Data Processing | pandas, numpy |
+| Machine Learning | scikit-learn, CatBoost |
+| Model Serialization | pickle, joblib |
+| Web Framework | Flask |
+| Version Control | Git |
+
+---
+
+## 📂 Project Structure
+
+ML_project/
+│
+├── app.py # Flask application
+├── artifacts/ # Saved models & preprocessors
+│
+├── src/
+│ ├── components/
+│ │ ├── data_ingestion.py
+│ │ ├── data_transformation.py
+│ │ └── model_trainer.py
+│ │
+│ ├── utils.py
+│ ├── exception.py
+│ └── logger.py
+│
+├── docs/
+│ └── PROJECT_OVERVIEW.md
+│
+├── requirements.txt
+└── README.md
+
+
+---
+
+## 🧩 Key Components Explained
+
+---
+
+### 1️⃣ Data Ingestion Component
+
+**File:** `src/components/data_ingestion.py`
+
+**Purpose:**  
+Responsible for introducing raw data into the ML pipeline in a **controlled and
+reproducible manner**.
+
+**Responsibilities:**
+- Read raw CSV dataset  
+- Validate file existence  
+- Perform train-test split  
+- Store processed datasets as artifacts  
+
+**Key Function:**  
+`initiate_data_ingestion()`  
+Acts as the **starting point** of the pipeline.
+
+---
+
+### 2️⃣ Data Transformation Component
+
+**File:** `src/components/data_transformation.py`
+
+**Purpose:**  
+Transforms raw tabular data into a **machine-learning-ready numerical format**.
+
+**Problems Addressed:**
+- Missing values  
+- Categorical string features  
+- Feature scaling  
+
+**Key Functions:**
+
+- `get_data_transformer_object()`  
+  - Builds a `ColumnTransformer`  
+  - Median imputation + scaling for numerical features  
+  - Mode imputation + one-hot encoding for categorical features  
+
+- `initiate_data_transformation()`  
+  - Applies preprocessing pipeline  
+  - Converts output to NumPy arrays  
+  - Saves `preprocessor.pkl`  
+
+**Outputs:**
+- `train_arr`  
+- `test_arr`  
+- `preprocessor.pkl`  
+
+---
+
+### 3️⃣ Model Trainer Component
+
+**File:** `src/components/model_trainer.py`
+
+**Purpose:**  
+Trains multiple regression models, applies **selective hyperparameter tuning**,
+and identifies the best-performing model.
+
+**Models Used:**
+- Linear Regression  
+- Random Forest Regressor  
+- Gradient Boosting Regressor  
+- CatBoost Regressor  
+
+**Key Function:**  
+`initiate_model_trainer()`
+
+- Uses **GridSearchCV** for sklearn-compatible models  
+- Trains CatBoost using native optimization  
+- Evaluates models using **R² score**
+
+---
+
+### 4️⃣ Utilities Module
+
+**File:** `src/utils.py`
+
+Provides reusable helper functions shared across the pipeline.
+
+**Key Functions:**
+- `save_object()` – Save Python objects as `.pkl`  
+- `load_object()` – Load serialized artifacts  
+- `evaluate_models()` – Model training and evaluation logic  
+
+---
+
+### 5️⃣ Exception Handling Module
+
+**File:** `src/exception.py`
+
+Implements standardized error handling with:
+- File name  
+- Line number  
+- Clear error context  
+
+Improves debugging and system reliability.
+
+---
+
+### 6️⃣ Logging Module
+
+**File:** `src/logger.py`
+
+Centralized logging for:
+- Debugging  
+- Monitoring  
+- Pipeline traceability  
+
+---
+
+### 7️⃣ Flask Application (Deployment Layer)
+
+**File:** `app.py`
+
+**Purpose:**  
+Exposes the trained ML pipeline as a **web-based application**.
+
+**Responsibilities:**
+- Load trained model and preprocessor  
+- Render HTML input form  
+- Accept user input  
+- Apply preprocessing  
+- Generate predictions  
+- Return results to the UI  
+
+---
+
+## 🔄 Final Pipeline Flow
+
+Raw Data
+↓
+Data Ingestion
+↓
+Data Transformation (preprocessor.pkl)
+↓
+Model Training
+↓
+Model Evaluation
+↓
+Saved Artifacts
+↓
+Flask Application
+↓
+User Prediction
+
+
+---
+
+## 🎯 Key Design Principles
+
+- Modular architecture  
+- Separation of concerns  
+- Reproducibility  
+- Scalability  
+- Production readiness  
+
+---
+
+## 📚 Learning Outcomes
+
+Through this project, you gain experience in:
+
+- Building real-world ML pipelines  
+- Debugging production-level ML issues  
+- Writing clean and maintainable code  
+- Applying hyperparameter tuning correctly  
+- Deploying ML models using Flask  
+
+---
+
+## 🚀 Future Enhancements
+
+- Model versioning  
+- REST API using FastAPI  
+- Dockerization  
+- CI/CD integration  
+- Model monitoring and logging  
+
+---
+
+## ✅ Conclusion
+
+This project demonstrates a **complete, production-aligned machine learning
+workflow**, combining data science, software engineering, and deployment
+practices. It is well-suited for **portfolio submission, interviews, and future
