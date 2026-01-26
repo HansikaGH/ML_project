@@ -1,222 +1,147 @@
-project_overview:
-  project_name: "Student Performance Prediction – End-to-End Machine Learning Pipeline"
+title: "Student Performance Prediction – End-to-End Machine Learning Pipeline"
 
-  problem_statement:
-    description: >
-      The objective of this project is to build an end-to-end machine learning
-      pipeline that predicts a student’s math score based on demographic,
-      educational, and test-related factors.
-    features_used:
-      - gender
-      - parental education level
-      - lunch type
-      - test preparation course
-    lifecycle_coverage:
-      - data ingestion
-      - data preprocessing
-      - model training
-      - model evaluation
-      - model deployment using Flask
+overview: >
+  This project implements a complete end-to-end machine learning pipeline
+  to predict a student’s math score using demographic and educational features.
+  The system follows real-world ML engineering practices, covering everything
+  from data ingestion to deployment using a Flask web application.
 
-  solution_overview:
-    architecture_style: "Modular, scalable, and production-aligned"
-    pipeline_steps:
-      - Raw data ingestion
-      - Data preprocessing and feature engineering
-      - Model training with selective hyperparameter tuning
-      - Model evaluation and comparison
-      - Artifact persistence (.pkl files)
-      - Web-based inference using Flask
+problem_statement: >
+  The objective of this project is to predict a student’s math score based on
+  factors such as gender, parental education level, lunch type, and test
+  preparation course. The focus is not only on model accuracy, but also on
+  building a scalable, reproducible, and production-ready ML pipeline.
 
-  high_level_architecture:
-    flow:
-      - CSV Dataset
-      - Data Ingestion
-      - Train / Test Split
-      - Data Transformation (Preprocessing)
-      - Model Training + Hyperparameter Tuning
-      - Model Evaluation
-      - Saved Artifacts (.pkl)
-      - Flask Application
-      - Prediction Output
+solution_overview:
+  - Raw data ingestion
+  - Data preprocessing and feature engineering
+  - Model training with selective hyperparameter tuning
+  - Model evaluation and comparison
+  - Saving trained artifacts (.pkl files)
+  - Web-based inference using Flask
 
-  technology_stack:
-    programming_language:
-      - Python 3.x
-    libraries_and_frameworks:
-      data_processing:
-        - pandas
-        - numpy
-      machine_learning:
-        - scikit-learn
-        - CatBoost
-      model_serialization:
-        - pickle
-        - joblib
-      web_framework:
-        - Flask
-      version_control:
-        - Git
+architecture: |
+  CSV Dataset
+     ↓
+  Data Ingestion
+     ↓
+  Train / Test Split
+     ↓
+  Data Transformation (Preprocessing)
+     ↓
+  Model Training + Hyperparameter Tuning
+     ↓
+  Model Evaluation
+     ↓
+  Saved Artifacts (.pkl)
+     ↓
+  Flask App → Prediction
 
-  project_structure:
-    root:
-      - app.py
-      - artifacts/
-      - src/
-      - docs/
-      - requirements.txt
-      - README.md
-    src:
-      components:
-        - data_ingestion.py
-        - data_transformation.py
-        - model_trainer.py
-      core_files:
-        - utils.py
-        - exception.py
-        - logger.py
-    docs:
-      - PROJECT_OVERVIEW.md
-      - architecture.md
-      - data_ingestion.md
-      - data_transformation.md
-      - model_trainer.md
-      - utils.md
-      - glossary.md
+technology_stack:
+  programming_language: "Python 3.x"
+  data_processing: ["pandas", "numpy"]
+  machine_learning: ["scikit-learn", "CatBoost"]
+  model_serialization: ["pickle", "joblib"]
+  web_framework: "Flask"
+  version_control: "Git"
 
-  key_components:
-    data_ingestion:
-      file: "src/components/data_ingestion.py"
-      purpose: >
-        Brings raw data into the ML pipeline in a controlled and reproducible way.
-      responsibilities:
-        - Read raw dataset (CSV)
-        - Validate file existence
-        - Split data into training and testing sets
-        - Store split datasets as artifacts
-      key_function:
-        name: "initiate_data_ingestion"
-        outputs:
-          - train.csv
-          - test.csv
-          - file paths for downstream components
+project_structure: |
+  ML_project/
+  ├── app.py                      # Flask application
+  ├── artifacts/                  # Saved models & preprocessors
+  ├── src/
+  │   ├── components/
+  │   │   ├── data_ingestion.py
+  │   │   ├── data_transformation.py
+  │   │   └── model_trainer.py
+  │   ├── utils.py
+  │   ├── exception.py
+  │   └── logger.py
+  ├── docs/
+  │   ├── PROJECT_OVERVIEW.md
+  │   ├── architecture.md
+  │   ├── data_ingestion.md
+  │   ├── data_transformation.md
+  │   ├── model_trainer.md
+  │   ├── utils.md
+  │   └── glossary.md
+  ├── requirements.txt
+  └── README.md
 
-    data_transformation:
-      file: "src/components/data_transformation.py"
-      purpose: >
-        Converts raw tabular data into a machine-learning-ready numerical format.
-      challenges_addressed:
-        - Missing values
-        - Categorical strings
-        - Feature scaling
-      responsibilities:
-        - Clean column names
-        - Separate features and target
-        - Handle missing values
-        - Encode categorical features
-        - Scale numerical features
-        - Save preprocessing logic
-      key_functions:
-        - name: "get_data_transformer_object"
-          description: >
-            Creates a ColumnTransformer for numeric and categorical preprocessing.
-        - name: "initiate_data_transformation"
-          outputs:
-            - train_arr
-            - test_arr
-            - preprocessor.pkl
+key_components:
+  data_ingestion: >
+    Handles reading raw data, validating input files, performing train-test
+    splits, and storing processed datasets. This component ensures that raw
+    data is handled separately from modeling logic and allows reproducibility.
 
-    model_trainer:
-      file: "src/components/model_trainer.py"
-      purpose: >
-        Trains multiple models, performs selective hyperparameter tuning,
-        compares performance, and identifies the best model.
-      responsibilities:
-        - Split features and target
-        - Train multiple regression models
-        - Apply hyperparameter tuning selectively
-        - Evaluate models using R² score
-      models_used:
-        - Linear Regression
-        - Random Forest Regressor
-        - Gradient Boosting Regressor
-        - CatBoost Regressor
-      key_function:
-        name: "initiate_model_trainer"
-        output: "Model score report"
+  data_transformation: >
+    Converts raw tabular data into a machine-learning-ready format by handling
+    missing values, encoding categorical features, scaling numerical features,
+    and saving preprocessing logic for reuse during inference.
 
-    utilities:
-      file: "src/utils.py"
-      purpose: "Reusable helper logic across the project"
-      responsibilities:
-        - Save trained objects
-        - Load saved artifacts
-        - Evaluate models
-      key_functions:
-        - save_object
-        - evaluate_models
+  model_trainer: >
+    Trains multiple regression models, applies selective hyperparameter tuning,
+    evaluates performance using R² score, and compares models to identify the
+    best-performing approach.
 
-    exception_handling:
-      file: "src/exception.py"
-      purpose: >
-        Provides standardized, contextual exception handling.
-      benefits:
-        - File name in error
-        - Line number in error
-        - Clear failure reason
+  utilities: >
+    Provides reusable helper functions such as saving/loading objects and
+    evaluating models. This prevents code duplication and keeps the pipeline
+    clean and maintainable.
 
-    logging:
-      file: "src/logger.py"
-      purpose: >
-        Centralized logging for debugging, monitoring,
-        and pipeline execution tracking.
+  exception_handling: >
+    Implements standardized exception handling that reports clear error
+    messages along with file names and line numbers to simplify debugging.
 
-    deployment:
-      file: "app.py"
-      framework: "Flask"
-      purpose: "Expose trained ML model as a web-based service"
-      responsibilities:
-        - Load preprocessor and model
-        - Render HTML form
-        - Accept user input
-        - Apply preprocessing
-        - Generate predictions
-        - Return results to UI
+  logging: >
+    Centralizes logging to track pipeline execution, debug issues, and support
+    future monitoring or production use.
 
-  final_pipeline_mental_model:
-    steps:
-      - Raw Data
-      - Data Ingestion
-      - Data Transformation (preprocessor.pkl)
-      - Model Training
-      - Model Evaluation
-      - Saved Artifacts
-      - Flask Application
-      - User Prediction
+  flask_application: >
+    Acts as the deployment layer that loads trained models and preprocessors,
+    accepts user input through a web interface, performs predictions, and
+    displays results to the user.
 
-  design_principles:
-    - Modular code structure
-    - Separation of concerns
-    - Reproducibility
-    - Scalability
-    - Production readiness
+final_pipeline_flow: |
+  Raw Data
+     ↓
+  Data Ingestion
+     ↓
+  Data Transformation (preprocessor.pkl)
+     ↓
+  Model Training
+     ↓
+  Model Evaluation
+     ↓
+  Saved Artifacts
+     ↓
+  Flask Application
+     ↓
+  User Prediction
 
-  learning_outcomes:
-    - Building real-world ML pipelines
-    - Debugging production-level issues
-    - Writing clean, maintainable code
-    - Applying hyperparameter tuning correctly
-    - Deploying ML models using Flask
+design_principles:
+  - Modular code structure
+  - Separation of concerns
+  - Reproducibility
+  - Scalability
+  - Production readiness
 
-  future_enhancements:
-    - Model versioning
-    - REST API using FastAPI
-    - Dockerization
-    - CI/CD integration
-    - Model monitoring and logging
+learning_outcomes:
+  - Building real-world ML pipelines
+  - Debugging production-level ML issues
+  - Writing clean and maintainable code
+  - Applying hyperparameter tuning correctly
+  - Deploying ML models using Flask
 
-  conclusion: >
-    This project demonstrates a complete machine learning workflow that
-    integrates data science, software engineering, and deployment practices.
-    It is suitable for portfolio submission, interviews, and further
-    production-grade enhancements.
+future_enhancements:
+  - Model versioning
+  - REST API using FastAPI
+  - Dockerization
+  - CI/CD integration
+  - Model monitoring and logging
+
+conclusion: >
+  This project demonstrates a complete machine learning workflow that combines
+  data science, software engineering, and deployment practices. It is suitable
+  for portfolio presentation, technical interviews, and future production
+  enhancements.
